@@ -4,17 +4,18 @@ const timelineData = [
         date: "May 2026 - Present",
         location: "London, UK",
         logo: "media/taxfix.webp",
-        summary: "Developing digital solutions to simplify tax filing and connect users with certified accountants.", link: "https://taxfix.com/en-gb/",
+        summary: "Building software at Taxfix International that simplifies tax filing and connects customers in the UK and Spain with certified accountants.",
+        link: "https://taxfix.com/en-uk/",
         achievements: [],
         skills: "React, TypeScript, C#"
     },
     {
-        title: "Software Engineer @ Birl",
+        title: "Software Engineer @ Birl (Contract)",
         date: "Feb 2026 - May 2026",
         location: "London, UK",
         logo: "media/birllogo.png",
         locked: true,
-        summary: "Scaled core technical pipelines for a circular fashion platform, automating how brands process and recover value from returned or excess inventory.",
+        summary: "Built software to help fashion brands automate returns and resell unsold stock. Worked closely with Odd Muse, AYM and PANGAIA.",
         link: "https://www.wearebirl.com/",
         achievements: [
             "Developed and maintained third party integrations across eBay, Vinted, and Shopify",
